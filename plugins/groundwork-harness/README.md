@@ -1,0 +1,33 @@
+# Groundwork Harness
+
+A disciplined working harness for Claude Code. It makes Claude plan in proportion to the task, gather evidence before changing code, delegate noisy work to focused subagents, and verify before it claims success, reporting each check as passed, failed or not run.
+
+Inspired by the working style of agent IDEs such as Google Antigravity. Groundwork Harness is an independent project and is not affiliated with or endorsed by Google.
+
+## What it does to your sessions
+- **Switches your output style to `Groundwork` while enabled.** The operating rules live in [`output-styles/groundwork.md`](output-styles/groundwork.md) and are applied automatically (`force-for-plugin`), replacing any output style you had chosen. Claude Code's own coding instructions are kept. Disable the plugin to get your previous style back.
+- **`/learn` writes to `~/.claude/CLAUDE.md`** on the current machine when you run it.
+- No hooks, no scripts, no network access, no credentials.
+
+## What's inside
+| Part | What it does |
+|---|---|
+| `output-styles/groundwork.md` | The operating rules: proportional planning, operating loop, autonomy limits, delegation, path rules for tests and UI |
+| `skills/deliver` | `/groundwork-harness:deliver`: acceptance checks → smallest change → evidence for each check |
+| `skills/migration-map` | Maps Antigravity concepts to Claude Code equivalents; loads only when relevant |
+| `commands/` | `/goal`, `/boost`, `/teamwork`, `/learn`, `/browser` |
+| `agents/` | `research`, `planner`, `executor`, `verifier`, `evidence-reviewer`, `browser` (the browser agent needs a Playwright MCP server) |
+| `app/claude-app-instructions.md` | Equivalent instructions for regular claude.ai chats: paste into Settings → Profile or a Project's instructions |
+
+## Optional add-on
+`groundwork-verify-gate` adds a `Stop` hook that enforces the verify-before-stop rule. It is available from the GitHub marketplace below, not from the plugin directory.
+
+## Install from GitHub
+```
+claude plugin marketplace add madhavmadupu/groundwork-harness
+claude plugin install groundwork-harness@groundwork-harness
+```
+Agent teams (used by `/teamwork` for long-lived parallel work) need `"env": { "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1" }` in `~/.claude/settings.json`.
+
+## License
+MIT — see [LICENSE](../../LICENSE).
