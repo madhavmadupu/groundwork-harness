@@ -1,5 +1,5 @@
 ---
-description: Deep reasoning pass (Antigravity /boost)
+description: Deep reasoning pass: compare approaches, implement the best, verify rigorously
 argument-hint: <task>
 ---
 

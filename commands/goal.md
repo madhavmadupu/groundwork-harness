@@ -1,5 +1,5 @@
 ---
-description: Pursue a goal to full completion (Antigravity /goal)
+description: Pursue a goal to full completion with verification
 argument-hint: <goal>
 ---
 

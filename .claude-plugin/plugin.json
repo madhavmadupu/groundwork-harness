@@ -1,9 +1,20 @@
 {
-  "name": "agy-harness",
-  "version": "1.0.0",
-  "description": "Antigravity-style working harness for Claude Code: proportional planning, evidence-based verification, subagent delegation, a verify-before-stop gate, and /goal, /deliver, /teamwork, /boost, /learn, /browser.",
+  "name": "groundwork-harness",
+  "version": "1.1.0",
+  "description": "A disciplined working harness for Claude Code: proportional planning, evidence-based verification, subagent delegation, and a gate that stops a turn from ending on unverified code edits. Adds /deliver, /goal, /teamwork, /boost, /learn, /browser and six agents.",
   "author": {
     "name": "madhavmadupu",
     "url": "https://github.com/madhavmadupu"
-  }
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/madhavmadupu/groundwork-harness",
+  "repository": "https://github.com/madhavmadupu/groundwork-harness",
+  "keywords": [
+    "workflow",
+    "verification",
+    "planning",
+    "subagents",
+    "hooks"
+  ],
+  "icon": "./.claude-plugin/icon.png"
 }

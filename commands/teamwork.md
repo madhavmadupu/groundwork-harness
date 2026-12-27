@@ -1,5 +1,5 @@
 ---
-description: Parallel multi-agent execution (Antigravity /teamwork and /swarm)
+description: Parallel multi-agent execution: subagents, workflows, or an agent team
 argument-hint: <project or goal>
 ---
 
@@ -11,7 +11,7 @@ Act as the coordinator of a small team of agents.
 2. Pick the lightest mechanism that fits:
    - **Parallel subagents** (default): several `Agent` calls in one message — `executor` for implementation slices, `research` for unknowns, `verifier` for checks.
    - **Dynamic workflow**: when the orchestration is code (fan out over many files/bugs, staged pipelines, cross-checking).
-   - **Agent team** (Antigravity swarm): only for long-lived parallel work that needs teammates to message each other. Requires `CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1`; one team per session, no nested teams.
+   - **Agent team**: only for long-lived parallel work that needs teammates to message each other. Requires `CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1`; one team per session, no nested teams.
 3. Every brief is all a worker gets. State what it owns, what it must not touch, the expected output format, and what done looks like.
 4. One owner per file. One verifier per 2–4 workers; verifiers report, authors fix.
 5. Do not poll. Collect results, check decisive claims yourself, integrate, and resolve conflicts.

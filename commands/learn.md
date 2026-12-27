@@ -1,5 +1,5 @@
 ---
-description: Persist a correction to global memory (Antigravity /learn)
+description: Persist a correction to this machine's global memory (~/.claude/CLAUDE.md)
 argument-hint: <correction or preference>
 ---
 

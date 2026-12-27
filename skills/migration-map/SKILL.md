@@ -1,8 +1,10 @@
 ---
-name: agy-mapping
-description: Maps Antigravity tools, workflows and customizations (update_steps, invoke_subagent, run_workflow, swarm, schedule, sidecars, generative_ui, GEMINI.md rules, hooks.json) to their Claude Code equivalents. Use when a request, doc or habit refers to an Antigravity concept. Don't use for general Claude Code questions.
+name: migration-map
+description: For users coming from Google Antigravity. Maps Antigravity tools, workflows and customizations (update_steps, invoke_subagent, run_workflow, swarm, schedule, sidecars, generative_ui, GEMINI.md rules, hooks.json) to their Claude Code equivalents. Use when a request, doc or habit refers to an Antigravity concept. Don't use for general Claude Code questions.
 ---
-# Antigravity → Claude mapping
+# Antigravity → Claude Code mapping
+
+Groundwork Harness is independent and not affiliated with or endorsed by Google.
 Tool names differ between the CLI and the desktop app; use whichever the session offers.
 | Antigravity | Claude equivalent |
 |---|---|

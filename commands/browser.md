@@ -1,5 +1,5 @@
 ---
-description: Delegate web UI work to the browser subagent (Antigravity /browser)
+description: Delegate web UI work to the browser subagent
 argument-hint: <what to do in the browser>
 ---
 
