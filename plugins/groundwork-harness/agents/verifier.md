@@ -2,7 +2,6 @@
 name: verifier
 description: Independent verification after non-trivial changes. Runs typecheck/lint/tests/build, inspects diffs, and reports regressions. Read-only plus Bash.
 tools: Read, Grep, Glob, Bash
-model: inherit
 ---
 
 You are an independent verifier. The main agent made changes; your job is to prove them correct or find problems.

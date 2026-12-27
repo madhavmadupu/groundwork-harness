@@ -1,7 +1,6 @@
 ---
 name: deliver
 description: Implement and verify a multi-step engineering change or bug fix, driven by acceptance checks and ending with evidence for each one. Use for hands-on delivery. Don't use for questions, reviews, or plan-only requests.
-argument-hint: <change to deliver>
 ---
 Task: $ARGUMENTS
 

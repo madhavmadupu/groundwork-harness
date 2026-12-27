@@ -1,6 +1,5 @@
 ---
 description: Persist a correction to this machine's global memory (~/.claude/CLAUDE.md)
-argument-hint: <correction or preference>
 ---
 
 Persist this correction so it applies to all future work: $ARGUMENTS

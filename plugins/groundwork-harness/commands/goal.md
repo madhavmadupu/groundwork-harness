@@ -1,6 +1,5 @@
 ---
 description: Pursue a goal to full completion with verification
-argument-hint: <goal>
 ---
 
 Goal: $ARGUMENTS

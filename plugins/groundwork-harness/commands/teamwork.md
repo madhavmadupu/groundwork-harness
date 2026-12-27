@@ -1,6 +1,5 @@
 ---
 description: "Parallel multi-agent execution: subagents, workflows, or an agent team"
-argument-hint: <project or goal>
 ---
 
 Project: $ARGUMENTS

@@ -1,6 +1,5 @@
 ---
 description: "Deep reasoning pass: compare approaches, implement the best, verify rigorously"
-argument-hint: <task>
 ---
 
 Task: $ARGUMENTS
