@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "agy-harness",
+  "description": "Antigravity-style working harness for Claude Code.",
+  "owner": {
+    "name": "madhavmadupu",
+    "url": "https://github.com/madhavmadupu"
+  },
+  "plugins": [
+    {
+      "name": "agy-harness",
+      "description": "Antigravity-style planning, verification, delegation and a verify-before-stop gate.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

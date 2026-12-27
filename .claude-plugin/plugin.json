@@ -1,0 +1,9 @@
+{
+  "name": "agy-harness",
+  "version": "1.0.0",
+  "description": "Antigravity-style working harness for Claude Code: proportional planning, evidence-based verification, subagent delegation, a verify-before-stop gate, and /goal, /deliver, /teamwork, /boost, /learn, /browser.",
+  "author": {
+    "name": "madhavmadupu",
+    "url": "https://github.com/madhavmadupu"
+  }
+}
