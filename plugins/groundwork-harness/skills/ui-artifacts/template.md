@@ -1,3 +1,8 @@
+# HTML template
+
+Copy this into a new `.html` file, keep the `:root` token block, and build inside `<main>`.
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -61,3 +66,4 @@
 </main>
 </body>
 </html>
+```

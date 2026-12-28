@@ -7,7 +7,7 @@ description: Design rules and a light/dark token template for self-contained HTM
 Consistency comes from removing choices: pick a role, not a colour; start from the template, not a blank page; follow numbers, not adjectives.
 
 ## HTML pages and artifacts
-- **Start from [template.html](template.html).** Copy it, keep its `:root` token block, and build inside `<main>`. The block carries light values and a `prefers-color-scheme: dark` override, because nothing outside the page supplies a theme.
+- **Start from [template.md](template.md).** Copy its HTML into a new file, keep its `:root` token block, and build inside `<main>`. The block carries light values and a `prefers-color-scheme: dark` override, because nothing outside the page supplies a theme.
 - **Inline widgets are different.** When a host tool provides its own CSS variables (for example the visualize tool's `read_me`), use the host's variables and do not paste this block.
 - **Colour by token only:** `var(--card)`, `var(--muted-foreground)`, `bg-[var(--card)]` in Tailwind. Never hardcode a light-only or dark-only colour (`#fff`, `bg-slate-900`) outside the token block. To add a colour, add a token with a light and a dark value.
 
