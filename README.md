@@ -4,7 +4,7 @@ A disciplined working harness for Claude Code: proportional planning, evidence b
 
 | Plugin | What it is |
 |---|---|
-| [`groundwork-harness`](plugins/groundwork-harness/) | The core: operating rules as an always-on output style, plus `/deliver`, `/goal`, `/teamwork`, `/boost`, `/learn`, `/browser` and six agents. No hooks or scripts. |
+| [`groundwork-harness`](plugins/groundwork-harness/) | The core: operating rules as an opt-in output style, plus `/deliver`, `/goal`, `/teamwork`, `/boost`, `/learn`, `/browser` and six agents. No hooks or scripts. |
 | [`groundwork-verify-gate`](plugins/verify-gate/) | Optional `Stop` hook that enforces verify-before-stop after code edits. |
 
 ## Install

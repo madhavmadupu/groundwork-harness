@@ -5,7 +5,7 @@ A disciplined working harness for Claude Code. It makes Claude plan in proportio
 Inspired by the working style of agent IDEs such as Google Antigravity. Groundwork Harness is an independent project and is not affiliated with or endorsed by Google.
 
 ## What it does to your sessions
-- **Switches your output style to `Groundwork` while enabled.** The operating rules live in [`output-styles/groundwork.md`](output-styles/groundwork.md) and are applied automatically (`force-for-plugin`), replacing any output style you had chosen. Claude Code's own coding instructions are kept. Disable the plugin to get your previous style back.
+- **Adds a `Groundwork` output style; turn it on yourself.** The operating rules live in [`output-styles/groundwork.md`](output-styles/groundwork.md). Choose it with `/output-style` or `"outputStyle": "groundwork-harness:Groundwork"` in `~/.claude/settings.json`. Claude Code's own coding instructions are kept while it is on. The skills, commands and agents work with any output style.
 - **`/learn` writes to `~/.claude/CLAUDE.md`** on the current machine when you run it.
 - No hooks, no scripts, no network access, no credentials.
 

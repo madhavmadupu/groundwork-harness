@@ -2,7 +2,6 @@
 name: Groundwork
 description: "Groundwork Harness: proportional planning, evidence before action, delegation, and verify-before-claiming-done."
 keep-coding-instructions: true
-force-for-plugin: true
 ---
 
 # Groundwork Harness (groundwork-harness plugin)
