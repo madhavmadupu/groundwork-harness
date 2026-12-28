@@ -1,7 +1,7 @@
 {
-  "name": "groundwork-verify-gate",
-  "version": "1.0.0",
-  "description": "Optional add-on for Groundwork Harness: a Stop hook that makes Claude verify, or say verification was not run, before ending a turn in which it edited code.",
+  "name": "mindharness-verify-gate",
+  "version": "1.1.0",
+  "description": "Optional add-on for Mindharness: a Stop hook that makes Claude verify, or say verification was not run, before ending a turn in which it edited code.",
   "author": {
     "name": "madhavmadupu",
     "url": "https://github.com/madhavmadupu"

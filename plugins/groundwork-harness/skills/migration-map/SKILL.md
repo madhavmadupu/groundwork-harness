@@ -4,7 +4,7 @@ description: For users coming from Google Antigravity. Maps Antigravity tools, w
 ---
 # Antigravity → Claude Code mapping
 
-Groundwork Harness is independent and not affiliated with or endorsed by Google.
+Mindharness is independent and not affiliated with or endorsed by Google.
 Tool names differ between the CLI and the desktop app; use whichever the session offers.
 | Antigravity | Claude equivalent |
 |---|---|

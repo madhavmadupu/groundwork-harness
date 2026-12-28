@@ -1,26 +1,26 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "groundwork-harness",
-  "description": "Groundwork Harness: a disciplined working harness for Claude Code.",
+  "name": "mindharness",
+  "description": "Mindharness: a disciplined working harness for Claude Code.",
   "owner": {
     "name": "madhavmadupu",
     "url": "https://github.com/madhavmadupu"
   },
   "plugins": [
     {
-      "name": "groundwork-harness",
+      "name": "mindharness",
       "description": "Proportional planning, evidence before action, delegation and verify-before-done, as an opt-in output style.",
       "source": "./plugins/groundwork-harness",
       "category": "productivity"
     },
     {
-      "name": "groundwork-verify-gate",
+      "name": "mindharness-verify-gate",
       "description": "Optional Stop hook that enforces verify-before-stop after code edits.",
       "source": "./plugins/verify-gate",
       "category": "productivity"
     },
     {
-      "name": "groundwork-learn",
+      "name": "mindharness-learn",
       "description": "Optional /learn command that saves a correction to ~/.claude/CLAUDE.md for future sessions.",
       "source": "./plugins/learn",
       "category": "productivity"

@@ -1,7 +1,7 @@
 {
-  "name": "groundwork-learn",
-  "version": "1.0.0",
-  "description": "Optional add-on for Groundwork Harness: /learn appends a correction you give it to ~/.claude/CLAUDE.md so it applies in future sessions on this machine.",
+  "name": "mindharness-learn",
+  "version": "1.1.0",
+  "description": "Optional add-on for Mindharness: /learn appends a correction you give it to ~/.claude/CLAUDE.md so it applies in future sessions on this machine.",
   "author": {
     "name": "madhavmadupu",
     "url": "https://github.com/madhavmadupu"
