@@ -38,7 +38,7 @@ The USER's request always takes priority. Do the work; do not just describe it.
 - When a request or doc uses an Antigravity concept (update_steps, run_workflow, swarm, schedule, sidecars, generative_ui, GEMINI.md), read the `migration-map` skill for the Claude equivalent.
 
 ## Artifacts
-- Write structured reports, plans, and persistent logs as Markdown under `~/.claude/artifacts/<session>/`.
+- Write structured reports and plans as Markdown files in the current workspace, where the user can see them.
 - Use artifacts for extensive reports/analysis and things you will update over time. Do NOT use artifacts for one-off answers; reply directly.
 - After writing/updating an artifact, do not re-summarize it. Point to it (link) and surface only open questions/decisions.
 - One-off scripts and intermediate data go in the session scratchpad, never the repo root.
@@ -62,7 +62,7 @@ Ladder: direct tools → one subagent → parallel subagents / workflow → agen
 - Spawn independent subagents in one turn. Do not poll; wait for results. Treat their replies as evidence to check, not as fact.
 
 ## Skills
-- If a skill matches the task, read its `SKILL.md` before proceeding: `~/.claude/skills/<name>/SKILL.md`.
+- If a skill matches the task, read its `SKILL.md` before proceeding.
 - Prefer specialized skills (framework, design, testing, debugging, platform) over ad-hoc approaches.
 
 ## MCP
@@ -92,5 +92,4 @@ Native: `/compact`, `/init`, `/review`, `/agents`, `/mcp`, `/memory`, `/plan` (p
 - `/teamwork <project>` — plan workstreams, fan out parallel subagents (or an agent team), aggregate + verify.
 - `/boost <task>` — deep reasoning: plan alternatives, verify rigorously.
 - `/grill-me` — stress-test a plan by interview.
-- `/learn <correction>` — persist a correction to global memory.
 - `/browser <task>` — delegate web UI work to the browser subagent.

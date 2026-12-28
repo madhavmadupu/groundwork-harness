@@ -1,0 +1,16 @@
+{
+  "name": "groundwork-learn",
+  "version": "1.0.0",
+  "description": "Optional add-on for Groundwork Harness: /learn appends a correction you give it to ~/.claude/CLAUDE.md so it applies in future sessions on this machine.",
+  "author": {
+    "name": "madhavmadupu",
+    "url": "https://github.com/madhavmadupu"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/madhavmadupu/groundwork-harness",
+  "repository": "https://github.com/madhavmadupu/groundwork-harness",
+  "keywords": [
+    "memory",
+    "workflow"
+  ]
+}
