@@ -21,7 +21,8 @@ Tool names differ between the CLI and the desktop app; use whichever the session
 | `swarm` | Agent teams (enabled via `CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS`); see `/teamwork` |
 | `schedule` (timer/cron) | `/loop`, `/schedule` (cloud), or the desktop app's scheduled tasks |
 | Automations (sidecars) | `/schedule` or desktop scheduled tasks — new ones must be confirmed by the user before they run |
-| `generative_ui` / `<agent-embed>` | inline widgets (visualize tool) or a published Artifact |
+| `generative_ui` / `<agent-embed>` | inline widgets (visualize tool) or a published Artifact; design rules and tokens in the `ui-artifacts` skill |
+| App theme tokens, Docs/Slides style guides | `ui-artifacts` skill (ships its own light/dark token block) |
 | `call_mcp_tool` | MCP tools exposed as `mcp__<server>__<tool>` |
 | Rules (`GEMINI.md`, `.agents/rules`) | `CLAUDE.md` hierarchy + `~/.claude/rules/*.md` (`paths:` frontmatter) |
 | Hooks (`hooks.json`) | `hooks` in `~/.claude/settings.json` |

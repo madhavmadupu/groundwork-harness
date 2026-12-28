@@ -15,6 +15,7 @@ Inspired by the working style of agent IDEs such as Google Antigravity. Groundwo
 | `output-styles/groundwork.md` | The operating rules: proportional planning, operating loop, autonomy limits, delegation, path rules for tests and UI |
 | `skills/deliver` | `/groundwork-harness:deliver`: acceptance checks → smallest change → evidence for each check |
 | `skills/migration-map` | Maps Antigravity concepts to Claude Code equivalents; loads only when relevant |
+| `skills/ui-artifacts` | Design rules and a light/dark token template for HTML pages and artifacts, plus a render-look-fix loop for decks and documents |
 | `commands/` | `/goal`, `/boost`, `/teamwork`, `/learn`, `/browser` |
 | `agents/` | `research`, `planner`, `executor`, `verifier`, `evidence-reviewer`, `browser` (the browser agent needs a Playwright MCP server) |
 | `app/claude-app-instructions.md` | Equivalent instructions for regular claude.ai chats: paste into Settings → Profile or a Project's instructions |
