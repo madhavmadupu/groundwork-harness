@@ -1,6 +1,6 @@
 # Mindharness Learn
 
-Optional add-on for [Mindharness](../groundwork-harness/). It adds one command:
+Optional add-on for [Mindharness](../mindharness/). It adds one command:
 
 - **`/mindharness-learn:learn <correction>`** appends the correction as a dated bullet under `## Learned corrections` in `~/.claude/CLAUDE.md`, so it applies to every future session on this machine. It refines an existing rule instead of adding a duplicate.
 

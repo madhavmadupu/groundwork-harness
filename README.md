@@ -4,7 +4,7 @@ A disciplined working harness for Claude Code: proportional planning, evidence b
 
 | Plugin | What it is |
 |---|---|
-| [`mindharness`](plugins/groundwork-harness/) | The core: operating rules as an opt-in output style, plus `/deliver`, `/goal`, `/teamwork`, `/boost`, `/browser` and six agents. No hooks or scripts. |
+| [`mindharness`](plugins/mindharness/) | The core: operating rules as an opt-in output style, plus `/deliver`, `/goal`, `/teamwork`, `/boost`, `/browser` and six agents. No hooks or scripts. |
 | [`mindharness-verify-gate`](plugins/verify-gate/) | Optional `Stop` hook that enforces verify-before-stop after code edits. |
 | [`mindharness-learn`](plugins/learn/) | Optional `/learn` command that saves a correction to `~/.claude/CLAUDE.md` for future sessions. |
 
@@ -18,8 +18,8 @@ claude plugin install mindharness-learn@mindharness         # optional
 For cloud sessions (claude.ai/code), add the marketplace at claude.ai/customize/plugins.
 
 ## Development
-- Try without installing: `claude --plugin-dir plugins/groundwork-harness --plugin-dir plugins/verify-gate --plugin-dir plugins/learn`
-- Validate: `claude plugin validate plugins/groundwork-harness --profile directory`
+- Try without installing: `claude --plugin-dir plugins/mindharness --plugin-dir plugins/verify-gate --plugin-dir plugins/learn`
+- Validate: `claude plugin validate plugins/mindharness --profile directory`
 - Hook tests: `node plugins/verify-gate/hooks/verify_gate.test.js`
 
 ## License

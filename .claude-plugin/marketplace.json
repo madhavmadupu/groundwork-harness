@@ -10,7 +10,7 @@
     {
       "name": "mindharness",
       "description": "Proportional planning, evidence before action, delegation and verify-before-done, as an opt-in output style.",
-      "source": "./plugins/groundwork-harness",
+      "source": "./plugins/mindharness",
       "category": "productivity"
     },
     {
